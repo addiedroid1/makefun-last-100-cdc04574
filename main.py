@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Write the entry line to /output/entry.txt."""
+"""Write the entry line to /output/entry.txt.
+
+One line, 169 characters: dinner for mum, thirty years in the making.
+"""
 
 import os
 
